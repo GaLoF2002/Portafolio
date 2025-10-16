@@ -1,0 +1,122 @@
+"use client"
+
+import { Card } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
+import { Button } from "@/components/ui/button"
+import { ExternalLink, Award } from "lucide-react"
+
+interface Course {
+  title: string
+  institution: string
+  completionDate: string
+  description: string
+  skills: string[]
+  certificateUrl: string
+  courseUrl: string
+}
+
+const courses: Course[] = [
+  {
+    title: "Machine Learning Specialization",
+    institution: "Stanford University - Coursera",
+    completionDate: "Marzo 2024",
+    description:
+      "Curso completo sobre fundamentos de Machine Learning, incluyendo regresión, clasificación, redes neuronales y sistemas de recomendación.",
+    skills: ["Python", "TensorFlow", "Scikit-learn", "Neural Networks"],
+    certificateUrl: "#",
+    courseUrl: "https://www.coursera.org/specializations/machine-learning-introduction",
+  },
+  {
+    title: "Full Stack Web Development",
+    institution: "freeCodeCamp",
+    completionDate: "Enero 2024",
+    description:
+      "Certificación completa en desarrollo web full stack, cubriendo frontend, backend, bases de datos y despliegue.",
+    skills: ["React", "Node.js", "MongoDB", "Express"],
+    certificateUrl: "#",
+    courseUrl: "https://www.freecodecamp.org/",
+  },
+  {
+    title: "AWS Certified Solutions Architect",
+    institution: "Amazon Web Services",
+    completionDate: "Noviembre 2023",
+    description:
+      "Certificación profesional en arquitectura de soluciones en la nube con AWS, incluyendo diseño de sistemas escalables y seguros.",
+    skills: ["AWS", "Cloud Architecture", "DevOps", "Security"],
+    certificateUrl: "#",
+    courseUrl: "https://aws.amazon.com/certification/",
+  },
+]
+
+export function Courses() {
+  return (
+    <section id="courses" className="py-20 bg-muted/30">
+      <div className="container mx-auto px-4">
+        <div className="max-w-6xl mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-balance">Cursos y Certificaciones</h2>
+            <p className="text-muted-foreground text-lg max-w-2xl mx-auto text-pretty">
+              Formación continua y certificaciones profesionales que respaldan mi experiencia técnica
+            </p>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            {courses.map((course, index) => (
+              <Card
+                key={index}
+                className="p-6 hover:shadow-lg transition-all duration-300 hover:scale-[1.02] bg-card border-border"
+              >
+                <div className="flex items-start gap-3 mb-4">
+                  <div className="p-2 rounded-lg bg-primary/10">
+                    <Award className="h-5 w-5 text-primary" />
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="font-semibold text-lg mb-1 leading-tight">{course.title}</h3>
+                    <p className="text-sm text-muted-foreground">{course.institution}</p>
+                  </div>
+                </div>
+
+                <p className="text-sm text-muted-foreground mb-2">Completado: {course.completionDate}</p>
+
+                <p className="text-sm mb-4 leading-relaxed">{course.description}</p>
+
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {course.skills.map((skill, skillIndex) => (
+                    <Badge key={skillIndex} variant="secondary" className="text-xs">
+                      {skill}
+                    </Badge>
+                  ))}
+                </div>
+
+                <div className="flex gap-2 pt-4 border-t border-border">
+                  <Button variant="outline" size="sm" className="flex-1 bg-transparent" asChild>
+                    <a
+                      href={course.certificateUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-2"
+                    >
+                      <Award className="h-4 w-4" />
+                      Certificado
+                    </a>
+                  </Button>
+                  <Button variant="outline" size="sm" className="flex-1 bg-transparent" asChild>
+                    <a
+                      href={course.courseUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center justify-center gap-2"
+                    >
+                      <ExternalLink className="h-4 w-4" />
+                      Ver Curso
+                    </a>
+                  </Button>
+                </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
