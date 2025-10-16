@@ -46,7 +46,7 @@ export function Header() {
             onClick={() => scrollToSection("hero")}
             className="text-lg font-semibold hover:text-primary transition-colors"
           >
-            Tu Nombre
+            Galo Andres Estrella
           </button>
 
           {/* Desktop Navigation */}

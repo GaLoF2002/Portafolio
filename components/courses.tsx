@@ -17,24 +17,24 @@ interface Course {
 
 const courses: Course[] = [
   {
-    title: "Machine Learning Specialization",
-    institution: "Stanford University - Coursera",
-    completionDate: "Marzo 2024",
+    title: "Python for Data Science, AI & Development",
+    institution: "IBM - Coursera",
+    completionDate: "Enero 2022",
     description:
       "Curso completo sobre fundamentos de Machine Learning, incluyendo regresión, clasificación, redes neuronales y sistemas de recomendación.",
     skills: ["Python", "TensorFlow", "Scikit-learn", "Neural Networks"],
-    certificateUrl: "#",
-    courseUrl: "https://www.coursera.org/specializations/machine-learning-introduction",
+    certificateUrl: "https://www.coursera.org/account/accomplishments/verify/TL4RKND1QX7B",
+    courseUrl: "https://www.coursera.org/account/accomplishments/verify/TL4RKND1QX7B",
   },
   {
-    title: "Full Stack Web Development",
-    institution: "freeCodeCamp",
-    completionDate: "Enero 2024",
+    title: "Python Project for Data Engineering",
+    institution: "Coursera Project Network",
+    completionDate: "Marzo 2024",
     description:
-      "Certificación completa en desarrollo web full stack, cubriendo frontend, backend, bases de datos y despliegue.",
-    skills: ["React", "Node.js", "MongoDB", "Express"],
-    certificateUrl: "#",
-    courseUrl: "https://www.freecodecamp.org/",
+      "Certificación completa en Data Engineering, cubriendo extracción, transformación y carga de datos.",
+    skills: ["Python", "ETL", "Data Pipelines", "SQL, NoSQL, APIs"],
+    certificateUrl: "https://www.coursera.org/account/accomplishments/verify/JP0BJ3WEZ1W6",
+    courseUrl: "https://www.coursera.org/learn/python-project-for-data-engineering",
   },
   {
     title: "AWS Certified Solutions Architect",

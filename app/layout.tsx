@@ -8,7 +8,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Tu Nombre - Desarrollador Full Stack",
+  title: "Galo Andres Estrella - Desarrollador Full Stack",
   description: "Portafolio personal de desarrollador full stack especializado en React, Next.js, IA y ML",
   generator: "v0.app",
 }

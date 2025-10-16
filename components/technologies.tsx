@@ -4,9 +4,13 @@ import { Progress } from "@/components/ui/progress"
 const technologies = [
   { name: "JavaScript / TypeScript", level: 95, category: "Lenguajes" },
   { name: "Python", level: 90, category: "Lenguajes" },
+  { name: "Java", level: 85, category: "Lenguajes" },
   { name: "React / Next.js", level: 95, category: "Frontend" },
+  { name: "Angular", level: 80, category: "Frontend" },
   { name: "Node.js / Express", level: 90, category: "Backend" },
+  { name: "Spring Boot", level: 85, category: "Backend" },
   { name: "PostgreSQL / MongoDB", level: 85, category: "Bases de Datos" },
+  { name: "SQL", level: 90, category: "Bases de Datos" },
   { name: "TailwindCSS", level: 95, category: "Estilos" },
   { name: "Git / GitHub", level: 90, category: "Herramientas" },
   { name: "Docker", level: 80, category: "DevOps" },
