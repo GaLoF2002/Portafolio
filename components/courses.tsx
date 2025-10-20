@@ -23,8 +23,8 @@ const courses: Course[] = [
     description:
       "Curso completo sobre fundamentos de Machine Learning, incluyendo regresión, clasificación, redes neuronales y sistemas de recomendación.",
     skills: ["Python", "TensorFlow", "Scikit-learn", "Neural Networks"],
-    certificateUrl: "https://www.coursera.org/account/accomplishments/verify/TL4RKND1QX7B",
-    courseUrl: "https://www.coursera.org/account/accomplishments/verify/TL4RKND1QX7B",
+    certificateUrl: "https://coursera.org/share/01956dc8e7a388f04d9e05fcca62cf68",
+    courseUrl: "https://www.coursera.org/learn/python-for-applied-data-science-ai",
   },
   {
     title: "Python Project for Data Engineering",
@@ -37,15 +37,44 @@ const courses: Course[] = [
     courseUrl: "https://www.coursera.org/learn/python-project-for-data-engineering",
   },
   {
-    title: "AWS Certified Solutions Architect",
-    institution: "Amazon Web Services",
-    completionDate: "Noviembre 2023",
-    description:
-      "Certificación profesional en arquitectura de soluciones en la nube con AWS, incluyendo diseño de sistemas escalables y seguros.",
-    skills: ["AWS", "Cloud Architecture", "DevOps", "Security"],
-    certificateUrl: "#",
-    courseUrl: "https://aws.amazon.com/certification/",
-  },
+  title: "Agile Planning for Software Products",
+  institution: "University of Alberta (Coursera)",
+  completionDate: "Noviembre 2023",
+  description:
+    "Curso enfocado en la planificación ágil de proyectos de software.",
+  skills: [
+    "Requirements Analysis",
+    "User Story",
+    "Software Development",
+    "Agile Project Management",
+    "User Requirements Documents",
+    "Sprint Planning",
+    "Project Planning",
+    "Agile Methodology"
+  ],
+  certificateUrl: "https://coursera.org/share/6b0d2ac3bff225d02c3cf52bb2fa14a3",
+  courseUrl: "https://www.coursera.org/learn/agile-planning-for-software-products"
+},
+{
+  title: "DevOps Culture and Mindset",
+  institution: "University of California, Davis (Coursera)",
+  completionDate: "Enero 2025",
+  description:
+    "Curso especializado en los fundamentos culturales y organizativos de DevOps. ",
+  skills: [
+    "DevOps",
+    "Continuous Integration (CI)",
+    "Continuous Delivery (CD)",
+    "Automation",
+    "Collaboration",
+    "Agile Mindset",
+    "Software Development Lifecycle (SDLC)",
+    "Process Improvement",
+    "Cultural Transformation"
+  ],
+  certificateUrl: "https://coursera.org/share/ebb56d10dd557d5164a3890f8b08456f",
+  courseUrl: "https://www.coursera.org/learn/devops-culture-and-mindset"
+}
 ]
 
 export function Courses() {
