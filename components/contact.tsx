@@ -29,13 +29,13 @@ export function Contact() {
     {
       name: "Email",
       icon: Mail,
-      href: "amdresestrella@gmail.com",
+      href: "mailto:amdresestrella@gmail.com",
       label: "amdresestrella@gmail.com",
     },
     {
       name: "LinkedIn",
       icon: Linkedin,
-      href: "www.linkedin.com/in/galo-andres-estrella-198502247",
+      href: "https://www.linkedin.com/in/galo-andres-estrella-198502247",
       label: "Perfil",
     },
     {
