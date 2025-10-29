@@ -19,34 +19,15 @@ const deployments = [
     description: "API REST para plataforma de comercio electrónico",
   },
   {
-    name: "Analytics Dashboard",
-    url: "https://analytics.example.com",
-    status: "active",
-    date: "2024-03-10",
-    description: "Dashboard de análisis de datos en tiempo real",
-  },
-  {
-    name: "Chat Application",
-    url: "https://chat.example.com",
-    status: "maintenance",
-    date: "2024-01-05",
-    description: "Aplicación de mensajería instantánea",
-  },
-  {
     name: "Blog Platform",
     url: "https://blog.example.com",
-    status: "active",
-    date: "2023-12-15",
-    description: "Plataforma de blogging con CMS personalizado",
+    status: "maintenance",
+    date: "2023-12-05",
+    description: "Plataforma de blogs con CMS integrado",
   },
-  {
-    name: "Task Manager",
-    url: "https://tasks.example.com",
-    status: "inactive",
-    date: "2023-11-20",
-    description: "Gestor de tareas y proyectos colaborativo",
-  },
+
 ]
+  
 
 const statusConfig = {
   active: {

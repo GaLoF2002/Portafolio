@@ -6,11 +6,11 @@ import Image from "next/image"
 
 const projects = [
   {
-    title: "Commerce Platform",
+    title: "Platafoma E-Commerce Constructora",
     description:
-      "Plataforma de comercio electrónico completa con carrito de compras, pasarela de pagos y panel de administración.",
+      "Plataforma de comercio electrónico para una constructora, permitiendo a los usuarios explorar cada propiedad y darle seguimiento a su proceso de compra. Demo Contraseña: admin@example.com / Admin123",
     image: "/modern-ecommerce-website.png",
-    stack: ["Next.js", "TypeScript", "Stripe", "PostgreSQL", "Tailwind CSS"],
+    stack: ["React.js", "Node.js", "Stripe", "MongoDB", "Tailwind CSS", "Express.js","Jest"],
     demo: "https://alphaeco-pre-ee5eff38dfb4.herokuapp.com/",
     code: "https://github.com/GaLoF2002/ProyectoCapstone",
   },

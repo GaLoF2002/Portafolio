@@ -29,26 +29,26 @@ export function Contact() {
     {
       name: "Email",
       icon: Mail,
-      href: "mailto:tu@email.com",
-      label: "tu@email.com",
+      href: "amdresestrella@gmail.com",
+      label: "amdresestrella@gmail.com",
     },
     {
       name: "LinkedIn",
       icon: Linkedin,
-      href: "https://linkedin.com/in/tu-perfil",
-      label: "/in/tu-perfil",
+      href: "www.linkedin.com/in/galo-andres-estrella-198502247",
+      label: "Perfil",
     },
     {
       name: "GitHub",
       icon: Github,
-      href: "https://github.com/tu-usuario",
-      label: "@tu-usuario",
+      href: "https://github.com/GaLoF2002",
+      label: "@GaLoF2002",
     },
     {
       name: "WhatsApp",
       icon: MessageCircle,
-      href: "https://wa.me/1234567890",
-      label: "+1 234 567 890",
+      href: "https://wa.ecu/0981279648",
+      label: "0981279648",
     },
   ]
 

@@ -22,7 +22,7 @@ export default function Home() {
       </main>
       <footer className="border-t border-border py-8">
         <div className="container mx-auto px-4 text-center text-sm text-muted-foreground">
-          <p>© {new Date().getFullYear()} Tu Nombre. Todos los derechos reservados.</p>
+          <p>© {new Date().getFullYear()} Galo Andres Estrella. Todos los derechos reservados.</p>
         </div>
       </footer>
     </div>
